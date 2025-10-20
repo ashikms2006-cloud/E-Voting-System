@@ -1,0 +1,7 @@
+{
+  "java.configuration.annotationProcessing.enabled": true,
+  "java.compile.nullAnalysis.mode": "automatic",
+  "maven.executable.path": "C:\\Program Files\\apache-maven-3.9.11\\bin\\mvn.cmd",
+  "java.import.maven.offline.enabled": false,
+  "maven.terminal.useJavaHome": true
+}
